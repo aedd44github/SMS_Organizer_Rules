@@ -164,6 +164,7 @@
     { "name": "Airtel", "domain": "airtel.in", "type": "TELECOM", "category": "OTHER", "brandId": "AIRTEL", "codes": ["AIRTEL", "AIRTL", "AIRINF", "AIRDTH"] },
     { "name": "Vi", "domain": "myvi.in", "type": "TELECOM", "category": "OTHER", "brandId": "VI", "codes": ["VICARE", "MYVI", "VODA", "IDEA"] },
     { "name": "BSNL", "domain": "bsnl.co.in", "type": "TELECOM", "category": "OTHER", "brandId": "BSNL", "codes": ["BSNL", "BSNLCL", "BSNLFT", "BSNLCT"] },
-    { "name": "Tata AIG", "domain": "tataaig.com", "type": "OTHER", "category": "OTHER", "codes": ["TATAAI", "TATAIG", "TAIGIC", "TAGINS"] }
+    { "name": "Tata AIG", "domain": "tataaig.com", "type": "OTHER", "category": "OTHER", "codes": ["TATAAI", "TATAIG", "TAIGIC", "TAGINS"] },
+    { "name": "National Informatics Centre", "domain": "nicsi.nic.in", "type": "OTHER", "category": "OTHER", "codes": ["NICSMS"] }
   ]
 }
