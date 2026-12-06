@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "categoryOverrides": {
     "PROMOTION": ["LSKART", "LENKRT", "SMHAVR", "MJPTEL", "GLOBY", "BPCLIN"],
     "OTHER": ["CTOPUP", "FLOBKS"]
