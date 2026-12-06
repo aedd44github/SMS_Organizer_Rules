@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "categoryOverrides": {
     "PROMOTION": ["LSKART", "LENKRT", "SMHAVR", "MJPTEL", "GLOBY", "BPCLIN"],
     "OTHER": ["CTOPUP", "FLOBKS"]
@@ -165,6 +165,8 @@
     { "name": "Vi", "domain": "myvi.in", "type": "TELECOM", "category": "OTHER", "brandId": "VI", "codes": ["VICARE", "MYVI", "VODA", "IDEA"] },
     { "name": "BSNL", "domain": "bsnl.co.in", "type": "TELECOM", "category": "OTHER", "brandId": "BSNL", "codes": ["BSNL", "BSNLCL", "BSNLFT", "BSNLCT"] },
     { "name": "Tata AIG", "domain": "tataaig.com", "type": "OTHER", "category": "OTHER", "codes": ["TATAAI", "TATAIG", "TAIGIC", "TAGINS"] },
-    { "name": "National Informatics Centre", "domain": "nicsi.nic.in", "type": "OTHER", "category": "OTHER", "codes": ["NICSMS"] }
+    { "name": "National Informatics Centre", "domain": "nicsi.nic.in", "type": "OTHER", "category": "OTHER", "codes": ["NICSMS"] },
+    { "name": "Excitel", "domain": "excitel.com", "type": "OTHER", "category": "OTHER", "codes": ["EXCITE"] },
+    { "name": "National Stock Exchange", "domain": "nseindia.com", "type": "OTHER", "category": "OTHER", "codes": ["NSESMS"] }
   ]
 }
