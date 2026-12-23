@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "categoryOverrides": {
     "PROMOTION": ["LSKART", "LENKRT", "SMHAVR", "MJPTEL", "GLOBY", "BPCLIN"],
     "OTHER": ["CTOPUP", "FLOBKS"]
@@ -149,8 +149,8 @@
     { "name": "EPFO", "domain": "epfindia.gov.in", "type": "GOV", "category": "OTHER", "codes": ["EPFO", "EPFIND", "EPFOHO"] },
     { "name": "Income Tax India", "domain": "incometax.gov.in", "type": "GOV", "category": "OTHER", "codes": ["ITDIND", "ITDEFL", "CPCITD"] },
     { "name": "Parivahan", "domain": "parivahan.gov.in", "type": "GOV", "category": "OTHER", "codes": ["VAAHAN", "ECHALN", "MORTH"] },
-    { "name": "Jio", "domain": "jio.com", "type": "TELECOM", "category": "OTHER", "brandId": "JIO", "codes": ["JIOINF", "RJIO", "JIO4G", "JIOFIB", "JIOCARE"] },
-    { "name": "Airtel", "domain": "airtel.in", "type": "TELECOM", "category": "OTHER", "brandId": "AIRTEL", "codes": ["AIRTEL", "AIRTL", "AIRINF", "AIRDTH"] },
+    { "name": "Jio", "domain": "jio.com", "type": "TELECOM", "category": "OTHER", "brandId": "JIO", "codes": ["JIOINF", "RJIO", "JIO4G", "JIOFIB", "JIOCARE","620019","620020","620040","620021","620038"] },
+    { "name": "Airtel", "domain": "airtel.in", "type": "TELECOM", "category": "OTHER", "brandId": "AIRTEL", "codes": ["AIRTEL", "AIRTL", "AIRINF", "AIRDTH","AIRBIL"] },
     { "name": "Vi", "domain": "myvi.in", "type": "TELECOM", "category": "OTHER", "brandId": "VI", "codes": ["VICARE", "MYVI", "VODA", "IDEA"] },
     { "name": "BSNL", "domain": "bsnl.co.in", "type": "TELECOM", "category": "OTHER", "brandId": "BSNL", "codes": ["BSNL", "BSNLCL", "BSNLFT", "BSNLCT"] },
     { "name": "National Informatics Centre", "domain": "nicsi.nic.in", "type": "OTHER", "category": "OTHER", "codes": ["NICSMS"] },
@@ -254,6 +254,11 @@
     { "name": "KFin Technologies", "domain": "kfintech.com", "type": "OTHER", "category": "OTHER", "brandId": "KFIN", "codes": ["KFINCR", "KFINMF", "KFTCRA", "KFWSDB"] },
     { "name": "NSDL Database Management", "domain": "ndml.in", "type": "OTHER", "category": "OTHER", "brandId": "NDML", "codes": ["133331", "133332", "INNDML", "NADNSD", "NDMLEX", "NDMLIN", "NDMLIX", "NDMLND", "NDMLNR", "NDMLNX", "NDNDML", "NIRSMS", "NRNDML"] },
     { "name": "SBI Funds Management", "domain": "sbimf.com", "type": "OTHER", "category": "OTHER", "brandId": "SBI_FM", "codes": ["SBIMFD", "SBIMFI", "SBIMFM"] },
-    { "name": "Link Intime India", "domain": "linkintime.co.in", "type": "OTHER", "category": "OTHER", "brandId": "LINKINTIME", "codes": ["LINKRT", "LNKRTA"] }
+    { "name": "Link Intime India", "domain": "linkintime.co.in", "type": "OTHER", "category": "OTHER", "brandId": "LINKINTIME", "codes": ["LINKRT", "LNKRTA"] },
+    { "name": "Aditya Birla Lifestyle", "domain": "ablbl.in", "type": "OTHER", "category": "OTHER", "brandId": "ablbl", "codes": ["ABLBL"] },
+    { "name": "Axis Max Life Insurance", "domain": "axismaxlife.com", "type": "OTHER", "category": "OTHER", "brandId": "Axis Insurance", "codes": ["AXMAXT"] },
+    { "name": "Central Registry of Securitisation Asset", "domain": "cersai.org.in/CERSAI/home.prg", "type": "OTHER", "category": "OTHER", "brandId": "CKYCRRe", "codes": ["CKYCR"] }
+
+    
   ]
 }
